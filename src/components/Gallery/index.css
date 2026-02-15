@@ -1,0 +1,32 @@
+.bg-container {
+  padding: 20px;
+  font-family: 'Roboto';
+}
+
+.image-container {
+  text-align: center;
+}
+
+.wallpaper-image {
+  width: 80%;
+  border-radius: 12px;
+}
+
+.main-heading {
+  font-size: 24px;
+  color: #1e293b;
+  margin-left:10%;
+}
+
+.caption {
+  margin-top: 4px;
+  color: #64748b;
+  font-size: 13px;
+  margin-left:10%;
+}
+
+.image-gallery {
+  display: flex;
+  margin-top: 20px;
+  margin-left:6%;
+}

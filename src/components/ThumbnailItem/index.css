@@ -1,0 +1,20 @@
+.thumb-item{
+    margin-right:12px;
+    list-style-type: none;
+}
+
+.thumb-btn{
+    background-color: transparent;
+    border: none;
+    cursor:pointer;
+}
+
+.thumbnail{
+    width:60px;
+    border-radius: 6px;
+    opacity: 0.5;
+}
+
+.active-thumb{
+    opacity: 1;
+}
